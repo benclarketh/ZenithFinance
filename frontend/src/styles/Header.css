@@ -1,0 +1,34 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.brand-mark {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #7cf6f0, #6b8bff);
+  color: #0a0d14;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+}
+
+.header h2 {
+  margin: 0.1rem 0 0;
+  color: #f7f9ff;
+}
+
+.eyebrow.small {
+  font-size: 0.8rem;
+  color: #9db1ff;
+}
